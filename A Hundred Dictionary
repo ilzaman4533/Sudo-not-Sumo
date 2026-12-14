@@ -1,0 +1,21 @@
+sha256 Hashing 
+- Unique 64-character cryptographic hash function. Unique file fingerprint(changing a single byte changes the entire hash) 
+-- check a suspicious file on VirusTotal or MalwareBazaar w/o executing the file.
+
+SSL/TLS
+- Cryptographic protocol for network traffic(HTTPS). Pre-encryption, TLS Certificate is sent
+-- The public TLS Certificate contains issuer details, validity dates, and domain names
+
+C2 Infrastructure
+- Network of team servers, proxies, domains, and services attackers use to send commands to infected hosts through malware.
+-- Only blocking a single C2 IP is not enough; Gotta go through the entire team behind the redirectors
+
+JA3 Fingerprints
+- Fingerprint generated from the unencrypted TLS Client Hello packet 
+-- Identifying specific malware families
+-- (TLS Client Hello(Plaintext) -> Server Hello(Plaintext) -> TLS Certificate(Plaintext in TLS 1.2) -> Encrypted connection).
+
+KQL
+- read-only query language
+- filter through DNS, proxy, email, and endpoint processes in logs for reconstruction of timeline
+
